@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>I Made Rendi Saskara | Portofolio Sistem Komputer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <nav class="navbar" role="navigation">
+                <div class="logo">Portofolio.</div>
+                <ul class="nav-links">
+                    <li><a href="#profil">Profil</a></li>
+                    <li><a href="#keterampilan">Keterampilan</a></li>
+                    <li><a href="#proyek">Dokumentasi Karya</a></li>
+                    <li><a href="#lainnya">Strength & Weakness</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section id="profil" class="hero-section card">
+            <div class="hero-content">
+                <header class="profile-header">
+                    <img class="avatar" src="img/FOTO_Saya1.jpg" alt="Foto I Made Rendi Saskara">
+                    <div class="hero-text">
+                        <h1>I Made Rendi Saskara</h1>
+                        <p class="tagline">Mahasiswa Sistem Komputer STIKOM Bali</p>
+                        <div class="contact-links">
+                            <a href="mailto:rendisaskara4713@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+                            <a href="https://www.linkedin.com/in/rendi-saskara-4ba529392/" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                            <a href="https://github.com/RendiSaskara" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </header>
+
+                <hr class="divider">
+
+                <div class="profile-details">
+                    <div class="bio-info">
+                        <p><strong>Jurusan:</strong> Sistem Komputer</p>
+                        <p><strong>Asal:</strong> Bali</p>
+                    </div>
+                    <div class="synopsis">
+                        <h3>Sinopsis</h3>
+                        <p>
+                          Saya memiliki ketertarikan yang kuat pada bidang pemrosesan citra digital dan analisis bentuk. Dalam pengembangan kompetensi tersebut, saya telah mengerjakan beberapa proyek akademik, antara lain penerapan teknik histogram equalization untuk meningkatkan kontras citra, deteksi & klasifikasi bentuk geometri, serta segmentasi warna untuk mengekstraksi objek berwarna merah pada citra buah-buahan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="keterampilan" class="skills-section card">
+            <h2 class="section-title"><i class="fa-solid fa-gears"></i> Keterampilan</h2>
+            <div class="skills-grid">
+                <article class="skill-item">
+                    <strong>Python</strong>
+                    <span>NumPy, OpenCV, scikit-image</span>
+                </article>
+                <article class="skill-item">
+                    <strong>Pengolahan Citra</strong>
+                    <span>Histogram EQ</span>
+                </article>
+                <article class="skill-item">
+                    <strong>Visi Komputer</strong>
+                    <span>Deteksi Bentuk, Segmentasi Warna</span>
+                </article>
+                
+            </div>
+        </section>
+
+        <section id="proyek" class="projects-section card">
+            <h2 class="section-title"><i class="fa-solid fa-code"></i> Dokumentasi Karya</h2>
+
+            <article class="project-card">
+                <div class="project-img">
+                    <img src="img/Gambar_Hasil1.JPG" alt="Hasil Histogram Equalization perbaikan kontras">
+                </div>
+                <div class="project-info">
+                    <h3>1) Histogram Equalization - Peningkatan Kualitas Citra</h3>
+                    <p>Pada salah satu tugas pemrosesan citra digital, saya diminta mengolah citra berwarna menjadi grayscale dan meningkatkan kualitas visualnya agar detail objek terlihat lebih jelas. Pada kondisi awal, citra memiliki distribusi intensitas yang kurang merata sehingga kontras tampak rendah dan beberapa bagian gambar sulit dibedakan dengan jelas.</p>
+                    
+                    <p>Tugas saya adalah meningkatkan kontras citra menggunakan teknik Histogram Equalization, dengan tujuan utama agar detail pada gambar, terutama bagian wajah dan tubuh harimau yang dapat terlihat lebih tajam, jelas, dan informatif untuk keperluan analisis.</p>
+
+                    <p>Langkah pertama yang saya lakukan adalah mengonversi citra dari format RGB ke grayscale. Setelah itu, saya menerapkan algoritma Histogram Equalization untuk meratakan distribusi tingkat keabuan pada citra. Seluruh proses dilakukan menggunakan library pengolahan citra digital sehingga hasil yang diperoleh dapat dievaluasi baik secara visual maupun secara kuantitatif.</p>
+
+                    <p>Hasil akhir menunjukkan peningkatan kontras yang sangat berarti. Detail tekstur bulu, pola loreng, serta elemen latar belakang tampil lebih jelas dan tajam. Dengan demikian, penerapan Histogram Equalization berhasil meningkatkan kualitas visual citra dan mencapai tujuan pemrosesan citra yang diharapkan.</p>
+
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-img">
+                    <img src="img/Gambar_Hasil2.JPG" alt="Hasil Morfologi Opening dan Closing">
+                </div>
+                <div class="project-info">
+                    <h3>2) Deteksi & Klasifikasi Bentuk Geometri</h3>
+                    <p>Pada sebuah studi kasus analisis bentuk, saya mengerjakan tugas untuk mendeteksi berbagai objek geometris pada sebuah citra. Di dalam citra tersebut terdapat beberapa jenis bentuk seperti persegi, segitiga, lingkaran, hingga berbagai polygon dengan jumlah sisi yang berbeda, sehingga diperlukan proses analisis yang lebih teliti.</p>
+
+                    <p>Tugas utama saya adalah melakukan deteksi kontur pada setiap objek, kemudian mengklasifikasikannya berdasarkan jumlah sisi yang dimiliki. Selain itu, saya juga perlu menghitung jumlah masing-masing jenis bentuk secara otomatis dan memastikan hasilnya akurat.</p>
+
+                    <p>Untuk menyelesaikan tugas tersebut, saya menggunakan metode deteksi kontur dan polygon approximation agar sistem dapat mengenali bentuk berdasarkan jumlah sudutnya. Setelah setiap objek berhasil diidentifikasi, saya menambahkan label pada masing-masing bentuk dan membuat proses perhitungan jumlah kemunculan setiap kategori bentuk berjalan secara otomatis.</p>
+
+                    <p>Hasilnya, sistem mampu mendeteksi bentuk dengan baik dan menampilkan label pada setiap objek yang terdeteksi. Selain itu, sistem juga berhasil menghasilkan rekapitulasi jumlah bentuk seperti segitiga, persegi, hexagon, lingkaran, dan bentuk lainnya dengan tingkat akurasi yang baik. Output ini dapat digunakan sebagai dasar untuk analisis lebih lanjut dalam tugas pengenalan objek berbasis citra.</p>
+
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-img">
+                    <img src="img/Gambar_Hasil3.JPG" alt="Hasil Segmentasi Warna buah merah">
+                </div>
+                <div class="project-info">
+                    <h3>3) Segmentasi Warna - Ekstraksi Buah Berwarna Merah</h3>
+                    <p>Dalam pembahasan mengenai segmentasi warna, saya mendapatkan tugas untuk memisahkan objek tertentu berdasarkan warna pada citra buah-buahan yang memiliki variasi warna yang cukup beragam.</p>
+
+                    <p>Tujuan utama dari tugas ini adalah mengekstraksi objek yang hanya memiliki warna merah, seperti apel, stroberi, dan rambutan, sekaligus menyaring objek lain yang tidak diperlukan agar tidak ikut terbaca dalam proses analisis.</p>
+
+                    <p>Untuk menyelesaikannya, saya menggunakan teknik segmentasi berbasis ruang warna dengan menetapkan rentang warna merah tertentu (color thresholding). Setelah itu, saya membuat mask khusus untuk objek berwarna merah kemudian menerapkannya pada citra asli, sehingga hanya objek berwarna merah yang terlihat.</p>
+
+                    <p>Hasilnya, proses segmentasi berhasil menampilkan buah berwarna merah secara jelas dan terpisah dari objek lainnya. Mask yang digunakan bekerja dengan baik sehingga proses ekstraksi berjalan efektif dan menunjukkan bahwa teknik segmentasi warna dapat diterapkan dengan baik pada citra nyata.</p>
+
+                  </div>
+            </article>
+        </section>
+
+        <section id="lainnya" class="analysis-section card">
+            <h2 class="section-title"><i class="fa-solid fa-chart-line"></i> Analisis Diri</h2>
+            <div class="sw-container">
+                <div class="sw-column">
+                    <h4><i class="fa-solid fa-plus-circle"></i> Kekuatan (Strengths)</h4>
+                    <ul>
+                       <li>Menguasai teknik dasar dan lanjutan pemrosesan citra (histogram equalization, segmentasi, shape detection)</li>
+                       <li>Mampu mengimplementasikan algoritma secara praktis dan menghasilkan output yang jelas serta terukur</li>
+                       <li>Memiliki dokumentasi kerja yang sistematis, informatif, dan menunjukkan alur kerja yang logis</li>
+
+                    </ul>
+                </div>
+                <div class="sw-column">
+                    <h4><i class="fa-solid fa-minus-circle"></i> Kelemahan (Weaknesses)</h4>
+                    <ul>
+                        <li>Fokus masih dominan pada kasus akademik, belum banyak contoh penerapan ke kasus industri/real-world</li>
+                        <li>Belum menampilkan analisis performa metode secara kuantitatif (misalnya akurasi, precision, dll.)</li>
+                        <li>Masih berbasis tugas individual, belum banyak menonjolkan kolaborasi tim atau proyek skala besar</li>
+                      </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Oleh I Made Rendi Saskara</p>
+    </footer>
+
+</body>
+</html>
